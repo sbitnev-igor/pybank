@@ -24,7 +24,7 @@ def main():
     amount = int(input("\nInput amount="))
     password = input("\nInput password=")
     new_balance = client1.update_deposit(amountDeposit=amount, password=password)
-    if new_balance != None
+    if new_balance != None:
         print("\nNew Balance:" + str(new_balance) + "\n")
     
 main()
