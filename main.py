@@ -20,10 +20,11 @@ def main():
     client1 = Account(name="Oleg", balance=1000, password="12345")
     print("\nClient №1 Name: " + client1.name)
     print("\nClient №1 Balance: " + client1.password)
-    
+
     amount = int(input("\nInput amount="))
     password = input("\nInput password=")
     new_balance = client1.update_deposit(amountDeposit=amount, password=password)
-    print("\nNew Balance:" + str(new_balance) + "\n")
+    if new_balance != None
+        print("\nNew Balance:" + str(new_balance) + "\n")
     
 main()
